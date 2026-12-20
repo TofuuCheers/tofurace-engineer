@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.0.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TofuRace", "TofuRace.csproj", "{568E5BF7-0486-4D76-BF27-3EF0B53320D3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TofuRace.Tests", "tests\TofuRace.Tests.csproj", "{70EC11F8-C858-4872-A542-42F7C75A144A}"
+EndProject
+Global
+  GlobalSection(SolutionConfigurationPlatforms) = preSolution
+    Debug|Any CPU = Debug|Any CPU
+    Release|Any CPU = Release|Any CPU
+  EndGlobalSection
+  GlobalSection(ProjectConfigurationPlatforms) = postSolution
+    {568E5BF7-0486-4D76-BF27-3EF0B53320D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+    {568E5BF7-0486-4D76-BF27-3EF0B53320D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    {568E5BF7-0486-4D76-BF27-3EF0B53320D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+    {568E5BF7-0486-4D76-BF27-3EF0B53320D3}.Release|Any CPU.Build.0 = Release|Any CPU
+    {70EC11F8-C858-4872-A542-42F7C75A144A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+    {70EC11F8-C858-4872-A542-42F7C75A144A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    {70EC11F8-C858-4872-A542-42F7C75A144A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+    {70EC11F8-C858-4872-A542-42F7C75A144A}.Release|Any CPU.Build.0 = Release|Any CPU
+  EndGlobalSection
+EndGlobal
