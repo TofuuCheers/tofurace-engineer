@@ -80,7 +80,8 @@ internal sealed partial class Dashboard : Window
             C.Overlays["Driver Inputs"].Enabled = true;
             model.SetMode(true);
         }
-        Title = "TofuRace Engineer";
+        Title = "TofuRace Engineer Personal";
+        Icon = System.Windows.Media.Imaging.BitmapFrame.Create(new Uri("pack://application:,,,/TofuRace.ico"));
         Width = 1110; Height = 740; MinWidth = 790; MinHeight = 540;
         WindowStartupLocation = WindowStartupLocation.CenterScreen;
         Background = Theme.Background; Foreground = Theme.Ink;

@@ -9,8 +9,11 @@
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <ApplicationIcon>TofuRace.ico</ApplicationIcon>
     <AssemblyName>TofuRace</AssemblyName>
+    <Product>TofuRace Engineer Personal</Product>
+    <AssemblyTitle>TofuRace Engineer Personal</AssemblyTitle>
     <StartupObject>TofuRace.Program</StartupObject>
     <Version>1.5.1</Version>
   </PropertyGroup>
+  <ItemGroup><Resource Include="TofuRace.ico" /></ItemGroup>
   <ItemGroup><Compile Remove="tests/**/*.cs;release/**/*.cs" /></ItemGroup>
 </Project>

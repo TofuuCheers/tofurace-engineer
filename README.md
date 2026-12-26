@@ -10,3 +10,14 @@ Export your settings from the app, exit, and extract the next portable release i
 
 ## Build
 On Windows with the .NET 10 SDK, run `dotnet build TofuRace.csproj -c Release`. Run `dotnet run --project tests/TofuRace.Tests.csproj` for the included checks.
+
+## Windows Personal installer
+
+To build the per-user installer, install the .NET 10 SDK and NSIS 3, then run the following from the repository root in PowerShell.
+
+```powershell
+dotnet publish .\TofuRace.csproj -c Release -r win-x64 --self-contained false -o .\release\personal
+& "${env:ProgramFiles(x86)}\NSIS\makensis.exe" "/DPUBLISH_DIR=$((Resolve-Path .\release\personal).Path)" .\packaging\TofuRace-Personal.nsi
+```
+
+The installer creates a Start menu shortcut with the project icon and an uninstall entry for TofuRace Engineer Personal. The client requires Microsoft .NET 10 Desktop Runtime x64.
